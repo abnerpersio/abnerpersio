@@ -26,6 +26,15 @@ I treat AI as part of the engineering process, with the same quality bar as the 
 - **QA agent** that maps the affected scenarios, starts the app and tests them in the browser at mobile and desktop widths, returning a pass/fail report with evidence.
 - **Project standard as code**: a kit that sets up strict TypeScript, type-aware ESLint with layer boundaries, knip, Vitest with coverage, CI with secret scan and dependency audit, plus `AGENTS.md` and `.agents/docs` written for LLM agents.
 
+#### 🧰 My Claude Code kits
+
+Packaged as Claude Code plugins. Private for now; happy to walk through them in a conversation.
+
+| Kit | Focus | Highlights |
+|-----|-------|------------|
+| **josue** | Software engineering | Project setup and adoption of the standard, feature refinement, issue → implementation → PR, PR review with parallel review agents, browser QA, security audit, release checks, agent-ready docs |
+| **eliezer** | Personal productivity | Daily briefing from Google Calendar and Gmail: today's events, conflicts, emails that need a reply and what to do first |
+
 ### 💼 Experience highlights
 
 - **Tech Lead @ Makasí** — leading the team on Node.js/TypeScript APIs and React apps in the financial domain.
