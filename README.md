@@ -1,7 +1,7 @@
 ## Hi, I'm Abner Persio 👋
 
 **Full-stack software engineer & Tech Lead** — backend-first, with 5+ years shipping TypeScript in production.
-I build Node.js APIs and React/React Native apps, mostly in **fintech** (PIX payments, escrow accounts, Open Finance), running on **AWS**.
+I build Node.js APIs and React/React Native apps, mostly in **banking and financial services**, running on **AWS**.
 
 Lately I've been designing **AI-assisted engineering workflows with Claude Code**: agents, skills and end-to-end flows that take a GitHub issue all the way to a reviewed, tested pull request.
 
