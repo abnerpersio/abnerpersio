@@ -1,60 +1,77 @@
-### This is me, Abner Persio 😃
+## Hi, I'm Abner Persio 👋
 
-_Typescript | React  | TailwindCSS | NestJS | Serverless | AWS | DynamoDB | Postgres | React Native_
+**Full-stack software engineer & Tech Lead** — backend-first, with 5+ years shipping TypeScript in production.
+I build Node.js APIs and React/React Native apps, mostly in **fintech** (PIX payments, escrow accounts, Open Finance), running on **AWS**.
 
-- 🧠 5+ years working with JS
-- 🖥️ experience with microservices and clean code
-- 🌎 conversational english and learning spanish
-- 📖 practicing more on aws infrastructure
+Lately I've been designing **AI-assisted engineering workflows with Claude Code**: agents, skills and end-to-end flows that take a GitHub issue all the way to a reviewed, tested pull request.
 
 ---
 
-### Contact me - 🇧🇷 | 🇺🇸
+### 🛠️ What I work with
 
-- via [LinkedIn](https://linkedin.com/in/abnerpersio/)
+| Area | Stack |
+|------|-------|
+| **Backend** | Node.js, TypeScript, NestJS, Express, Prisma, PostgreSQL, MongoDB, DynamoDB, RabbitMQ, Redis |
+| **Frontend & Mobile** | React, React Native (Expo), TanStack Query, Zustand, Tailwind CSS, shadcn/ui |
+| **Cloud & Infra** | AWS (CDK, Lambda, API Gateway, SQS, S3, CloudFront, Cognito), Docker, GitHub Actions |
+| **Observability** | Grafana, Tempo (TraceQL), Sentry |
+| **AI** | Claude Code (agents, skills, plugins, MCP), OpenAI API |
+
+### 🤖 AI-assisted engineering
+
+I treat AI as part of the engineering process, with the same quality bar as the rest of the codebase:
+
+- **Custom skills** for the whole delivery cycle: refine a feature into a spec, open issues with scenarios and acceptance criteria, implement an issue end to end, commit, open PRs and run release checks.
+- **Specialized review agents** that run in parallel on every change: correctness & regressions, project guidelines, and security (access control, injection, secrets, infra).
+- **QA agent** that maps the affected scenarios, starts the app and tests them in the browser at mobile and desktop widths, returning a pass/fail report with evidence.
+- **Project standard as code**: a kit that sets up strict TypeScript, type-aware ESLint with layer boundaries, knip, Vitest with coverage, CI with secret scan and dependency audit, plus `AGENTS.md` and `.agents/docs` written for LLM agents.
+
+### 💼 Experience highlights
+
+- **Tech Lead @ Makasí** — leading the team on Node.js/TypeScript APIs and React apps in the financial domain.
+- Queues, caching and service restructuring for scalability and security; production debugging across webhooks, queues, logs and traces.
+- Led a frontend team, set code standards and technical reviews; built NestJS microservices (PostgreSQL, MongoDB, Azure Service Bus).
+- Serverless apps on AWS (CloudFront, DynamoDB, S3) for a US real-estate consulting client.
 
 ---
 
-### Projects
+### 🚀 Featured projects
 
-### 📱 Fullstack
+#### Full-stack
 
-| Name | Techs | Description |
-|------|-------|-------------|
-| 🍽️ foodiary - [Backend](https://github.com/abnerpersio/foodiary-api) / [Mobile](https://github.com/abnerpersio/foodiary-app) | ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB) ![React Query](https://img.shields.io/badge/React_Query-FF4154?style=flat&logo=reactquery&logoColor=white) ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat&logo=amazondynamodb&logoColor=white) ![AWS S3](https://img.shields.io/badge/S3-569A31?style=flat&logo=amazons3&logoColor=white) ![AWS SQS](https://img.shields.io/badge/SQS-FF4F8B?style=flat&logo=amazonsqs&logoColor=white) ![AWS Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat&logo=awslambda&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white) | App for sending and calculating macronutrients and calories from foods based on user profile and goals | 
-| 🧾 Fincheck - [Backend](https://github.com/abnerpersio/fincheck-api) / [Frontend](https://github.com/abnerpersio/fincheck-web) | ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![React Query](https://img.shields.io/badge/React_Query-FF4154?style=flat&logo=reactquery&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white) | App to manage your personal finances. |
-| 🍽️ Waiter APP - [Backend](https://github.com/abnerpersio/waiter-backend) / [Frontend](https://github.com/abnerpersio/waiter-web) / [Mobile](https://github.com/abnerpersio/waiter-app) | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB) ![Styled Components](https://img.shields.io/badge/Styled--Components-20232A?style=flat&logo=styled-components&logoColor=white) ![WebSockets](https://img.shields.io/badge/WebSockets-000000?style=flat&logo=socket.io&logoColor=white) | Restaurant ordering app with web and mobile versions. |
-| 👥 My contacts - [Backend](https://github.com/abnerpersio/mycontacts-backend) / [Frontend](https://github.com/abnerpersio/mycontacts-frontend) | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Styled Components](https://img.shields.io/badge/Styled--Components-20232A?style=flat&logo=styled-components&logoColor=white) | Contact manager built during a JS course. |
-| 🎬 [Movies catalog](https://github.com/abnerpersio/movies-catalog) | ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Styled Components](https://img.shields.io/badge/Styled--Components-20232A?style=flat&logo=styled-components&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white) | Frontend app to browse and filter movies. |
-| 🛒 [Shopify wish list](https://github.com/abnerpersio/shopify-wish-list) | ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) | Simple product search app for Shopify stores. |
-| 🎫 Ingresso.go - [Backend](https://github.com/abnerpersio/ingresso.go-api) / [Frontend](https://github.com/abnerpersio/ingresso.go-fe) | ![GO](https://img.shields.io/badge/golang-00ADD8?style=flat&logo=go&logoColor=61DAFB) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![React Query](https://img.shields.io/badge/React_Query-FF4154?style=flat&logo=reactquery&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white) | Cinema tickets selling app. |
+| Project | Stack | What it does |
+|---------|-------|--------------|
+| 🍽️ **Foodiary** — [API](https://github.com/abnerpersio/foodiary-api) · [Mobile](https://github.com/abnerpersio/foodiary-app) | React Native, TanStack Query, Lambda, API Gateway, DynamoDB, SQS, S3, Cognito, AWS CDK, OpenAI | Snap a photo or record a voice note of a meal — AI calculates calories and macros and tracks your daily goals. |
+| 🧾 **Fincheck** — [API](https://github.com/abnerpersio/fincheck-api) · [Web](https://github.com/abnerpersio/fincheck-web) | NestJS, React, React Query, Tailwind | Personal finance manager. |
+| 🍽️ **Waiter App** — [API](https://github.com/abnerpersio/waiter-backend) · [Web](https://github.com/abnerpersio/waiter-web) · [Mobile](https://github.com/abnerpersio/waiter-app) | MongoDB, React, React Native, WebSockets | Restaurant ordering with real-time updates on web and mobile. |
+| 🎫 **Ingresso.go** — [API](https://github.com/abnerpersio/ingresso.go-api) · [Web](https://github.com/abnerpersio/ingresso.go-fe) | Go, React, React Query, Tailwind | Cinema ticket sales. |
 
-### 🧩 APIs & Microservices
+#### APIs & services
 
+| Project | Stack | What it does |
+|---------|-------|--------------|
+| 💸 [Billing helper](https://github.com/abnerpersio/billing-helper) | TypeScript, Docker, Jest | Validates Brazilian bank slip (boleto) barcodes and returns their data. |
+| 📧 [Emailer](https://github.com/abnerpersio/emailer) | TypeScript, Redis, Docker | Async email sender with a queue and pluggable providers. |
+| 📁 [File uploader](https://github.com/abnerpersio/file-uploader) | TypeScript, Jest, Clean Architecture | Uploads files to different cloud storage providers. |
+| 🧱 [Bedrock API](https://github.com/abnerpersio/bedrock-api) | TypeScript, MongoDB, Nginx, Docker | Playground for API security practices. |
+| 🌐 [WebSockets on API Gateway](https://github.com/abnerpersio/websockets-aws-apigw) | AWS API Gateway, Lambda, Serverless | Real-time WebSocket backend on AWS. |
 
-| Name | Techs | Description |
-|------|-------|-------------|
-| 💸 [Billing helper](https://github.com/abnerpersio/billing-helper) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white) | Validates billet bar codes and returns info. |
-| 📧 [Emailer](https://github.com/abnerpersio/emailer) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) | Async email sender with queue and provider support. |
-| 📁 [File uploader](https://github.com/abnerpersio/file-uploader) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white) ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-000000?style=flat&logo=cleanarchitecture&logoColor=white) | Upload files to different cloud storage services. |
-| 🧪 [Github proxy](https://github.com/abnerpersio/github-proxy) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white) ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-000000?style=flat&logo=cleanarchitecture&logoColor=white) | API to fetch user and repo data from GitHub. |
-| 🧱 [Bedrock API](https://github.com/abnerpersio/bedrock-api) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white) | API focused on learning and testing API security. |
-| 📚 [Studier API](https://github.com/abnerpersio/studier-api) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white) ![Amazon EC2](https://img.shields.io/badge/Amazon_EC2-FF9900?style=flat&logo=amazonaws&logoColor=white) | API to manage users and lessons. |
+<details>
+<summary>More projects & studies</summary>
 
-### ☁️ Cloud
+| Project | Stack | What it does |
+|---------|-------|--------------|
+| 👥 My Contacts — [API](https://github.com/abnerpersio/mycontacts-backend) · [Web](https://github.com/abnerpersio/mycontacts-frontend) | PostgreSQL, React | Contact manager. |
+| 🎬 [Movies catalog](https://github.com/abnerpersio/movies-catalog) | React, Figma | Browse and filter movies. |
+| 🛒 [Shopify wish list](https://github.com/abnerpersio/shopify-wish-list) | React | Product search for Shopify stores. |
+| 🧪 [GitHub proxy](https://github.com/abnerpersio/github-proxy) | TypeScript, Jest, Clean Architecture | Fetches user and repo data from GitHub. |
+| 📚 [Studier API](https://github.com/abnerpersio/studier-api) | TypeScript, Prisma, Docker, EC2 | Users and lessons management. |
+| 🐳 [node-aws](https://github.com/abnerpersio/node-aws) | TypeScript, Docker, EC2 | Deploying a Node backend on AWS. |
 
-| Name | Techs | Description |
-|------|-------|-------------|
-| 🌐 [Websockets with AWS API Gateway](https://github.com/abnerpersio/websockets-aws-apigw) | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![API Gateway](https://img.shields.io/badge/API_Gateway-FF4F00?style=flat&logo=amazonaws&logoColor=white) ![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat&logo=awslambda&logoColor=white) ![Serverless](https://img.shields.io/badge/Serverless-FD5750?style=flat&logo=serverless&logoColor=white) | Real-time WebSocket backend using AWS services. |
-| 🐳 [node-aws](https://github.com/abnerpersio/node-aws) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-FF4F00?style=flat&logo=amazonaws&logoColor=white) ![Amazon EC2](https://img.shields.io/badge/Amazon_EC2-FF9900?style=flat&logo=amazonaws&logoColor=white) | Learning project to deploy backend on AWS. |
+</details>
 
---- 
+---
 
-<div style="display: inline_block">
-  <img align="center" alt="Javascript icon" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Typescript icon" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="React icon" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Node icon" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
-  <img align="center" alt="AWS icon" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg">
-  <img align="center" alt="Docker icon" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-plain-wordmark.svg">
-</div>
+### 📫 Contact
+
+[LinkedIn](https://linkedin.com/in/abnerpersio/) · 🇧🇷 Portuguese · 🇺🇸 English (conversational) · 🇪🇸 learning Spanish
